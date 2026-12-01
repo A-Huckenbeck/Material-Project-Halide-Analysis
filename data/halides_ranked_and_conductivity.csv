@@ -13,7 +13,7 @@ LiGaCl4,mp-28341,Monoclinic,24,P2_1/c,0.0,stable,1,0.0,,,,,Searching
 LiGaBr3,mp-28327,Monoclinic,20,P2_1/m,0.0,stable,1,0.0,,,,,Searching
 LiGaCl3,mp-29344,Orthorhombic,40,Pnma,0.0,stable,1,0.0,,,,,Searching
 Li3AlF6,mp-15254,Monoclinic,60,C2/c,0.0,stable,2,1.614824333330489,6e-5,300,two-probe AC (10kHz),10.1016/0167-2738(89)90040-4,Measured
-LiAlCl4,mp-22983,Monoclinic,24,P2_1/c,0.0,stable,1,0.0,,,,,Searching
+LiAlCl4,mp-22983,Monoclinic,24,P2_1/c,0.0,stable,1,0.0,1e-6,25,AC Impedance (complexe plane 50Hz-100kHz),10.1149/1.2133238,Measured
 Li2SnF6,mp-1205739,Trigonal,9,P-31m,0.0,stable,1,0.0,,,,,Searching
 Li3GaF6,mp-15558,Monoclinic,60,C2/c,0.0,stable,1,0.0,,,,,Searching
 LiGaBr4,mp-28326,Monoclinic,24,P2_1/c,0.0,stable,1,0.0,,,,,Searching
