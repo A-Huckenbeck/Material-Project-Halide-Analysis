@@ -2,7 +2,7 @@
 
 An open database of lithium halide species relevant to all solid state batteries, combining computational screening for the data gathered from Materials Project with a curated collection of experimentally reported Ionic conductivities.
 
-# Status: Work in progress: 11 out of 59 species have been curated so far (updated 2026-12-02)
+# Status: Work in progress: 12 out of 60 species have been curated so far (updated 2026-12-02)
 
 Experimental conductivities are added manually over time, each traced to its primary source. See the curation status.
 
@@ -45,6 +45,7 @@ Compositions marked Hypothetical are potential synthesis candidates.
 
 - **Stability cutoff**: In order to weed out unstable compounds, a cutoff value of 0.10 eV was put in place. species with an energy above hull higher than this cutoff were culled from the dataset, those within remained, this cutoff value was chosen after investigating the paper by Wenhao Sun et al. Science Advances DOI: https://doi.org/10.1126/sciadv.1600225
 - **Curation criterion**: **Only pure material will be reported**, a conductivity is only recorded if and only if the pure material has been measured. No composites, doped, or nano structured materials. For exemple Li₃GaF₆ had a reported value of 10⁻⁴ S/cm (source: Hu et al. (Energy Storage Materials 28, 37, 2020, DOI: 10.1016/j.ensm.2020.02.018)), however it refers to an ionic liquid decorated nano composite, it therefore remains in the Not_Reported category.
+- **Literature-only entries**: Some compositions have been synthesized and characterized in the primary literature but have no corresponding Materials Project phase at the time of the download. These rows carry an empty Material ID and empty computed fields. They are the opposite of the Hypothetical status (for example Li3TiCl6 Wang et al., Nature Communications 14, 1396 (2023), DOI: 10.1038/s41467-023-37122-7 — Li₃TiCl₆).
 - **Values are total conductivities**: (bulk and grain boundary) unless the source explicitly separates them, which is the common practice in EIS curation.
 - **Conductivity values are not normalized to a common temperature !**: Values at different temperatures are not directly comparable, compare them within sources only
 - **Iron containing phases**: They carry additional uncertainty from their magnetic state dependence in DFT (GGA+U choices affect hull distance)
@@ -62,6 +63,7 @@ Compositions marked Hypothetical are potential synthesis candidates.
 - Shi et al., Adv. Funct. Mater. (2023), DOI: 10.1002/adfm.202213638 — Li₃ErBr₆
 - Baumgärtner et al., ACS Energy Lett. 10, 5891 (2025), DOI: 10.1021/acsenergylett.5c02476 — Li₂FeCl₄
 - Kanno, Takeda, Mori & Yamamoto, Chem. Lett. 16, 1465 (1987), DOI: 10.1246/cl.1987.1465 — Li₆FeCl₈
+- Wang, Gu, Xi, Hu & Ma, Nat. Commun. 14, 1396 (2023), DOI: 10.1038/s41467-023-37122-7 — Li₃TiCl₆
 
 **Background references**:
 - Asano, Sakai, Ouchi, Sakaida, Miyazaki & Hasegawa, Advanced Materials 30, 1803075 (2018), DOI: 10.1002/adma.1803075
