@@ -1,5 +1,5 @@
 formula,material_id,group,n_sites,symmetry_symbol,stability_eV,stability_type,n_polymorphes,spread_meV,Conductivity_S/cm,Temperature_C,Method,Source,Data_Status
-Li3InCl6,mp-676109,Monoclinic,60,C2,0.0,stable,1,0.0,1.03e-3,25,EIS,10.1016/j.matdes.2023.111690,measured
+Li3InCl6,mp-676109,Monoclinic,60,C2,0.0,stable,1,0.0,1.03e-3,25,EIS,10.1016/j.matdes.2023.111690,Measured
 LiInF4,mp-8892,Orthorhombic,24,Pbcn,0.0,stable,1,0.0,,,,,Searching
 LiYF4,mp-3700,Tetragonal,12,I4_1/a,0.0,stable,3,17.37761750000022,,,,,Searching
 Li3ErBr6,mp-1222492,Monoclinic,10,C2,0.0,stable,2,2.015753999996761,,,,,Searching
@@ -8,7 +8,7 @@ Li3Zr4F19,mp-29040,Triclinic,52,P-1,0.0,stable,1,0.0,,,,,Searching
 LiBiF4,mp-28567,Tetragonal,12,I4_1/a,0.0,stable,1,0.0,,,,,Searching
 LiBiF6,mp-27419,Trigonal,8,R-3,0.0,stable,1,0.0,,,,,Searching
 Li2ZrF6,mp-542219,Monoclinic,36,P2_1/c,0.0,stable,3,54.68540666666488,,,,,Searching
-Li2TiF6,mp-7603,Tetragonal,18,P4_2/mnm,0.0,stable,1,0.0,,,,,Searching
+Li2TiF6,mp-7603,Tetragonal,18,P4_2/mnm,0.0,stable,1,0.0,2e-4,300,two-probe AC (10kHz),10.1016/0167-2738(89)90040-4,Measured
 LiGaCl4,mp-28341,Monoclinic,24,P2_1/c,0.0,stable,1,0.0,,,,,Searching
 LiGaBr3,mp-28327,Monoclinic,20,P2_1/m,0.0,stable,1,0.0,,,,,Searching
 LiGaCl3,mp-29344,Orthorhombic,40,Pnma,0.0,stable,1,0.0,,,,,Searching
@@ -40,7 +40,7 @@ Li3InBr6,mp-1147621,Monoclinic,20,C2/c,0.019537600999998794,stable,2,14.66895600
 LiFe2F7,mp-776692,Monoclinic,40,P2_1/c,0.021258894555547414,stable,3,76.87667475000026,,,,,Searching
 LiFeF3,mp-777522,Orthorhombic,10,Cmc2_1,0.022920700999998544,stable,32,74.63356550000012,,,,,Searching
 Li2Fe3F8,mp-776754,Triclinic,13,P-1,0.025608903461538546,stable,9,64.08339557692422,,,,,Searching
-Li3YBr6,mp-1147619,Monoclinic,20,C2/c,0.02565027199999914,stable,1,0.0,3.31e-3,25,EIS,10.1016/j.nanoen.2020.105097,measured
+Li3YBr6,mp-1147619,Monoclinic,20,C2/c,0.02565027199999914,stable,1,0.0,3.31e-3,25,EIS,10.1016/j.nanoen.2020.105097,Measured
 Li2FeBr4,mp-22967,Orthorhombic,7,Cmmm,0.02874205428571397,stable,2,1.4154428571426791,,,,,Searching
 Li2FeCl4,mp-1222745,Orthorhombic,14,Imma,0.032670877857142955,stable,3,38.10229385714248,,,,,Searching
 LiScF4,mp-559598,Tetragonal,12,I4_1/a,0.03357670833333248,stable,1,0.0,,,,,Searching
