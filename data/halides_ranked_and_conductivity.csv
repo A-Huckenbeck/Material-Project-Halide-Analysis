@@ -1,4 +1,5 @@
 formula,material_id,group,n_sites,symmetry_symbol,stability_eV,stability_type,n_polymorphes,spread_meV,Conductivity_S/cm,Temperature_C,Method,Source,Data_Status
+Li3TiCl6,,,,,,,,1.04e-3,25,EIS,10.1038/s41467-023-37122-7,Measured
 Li3InCl6,mp-676109,Monoclinic,60,C2,0.0,stable,1,0.0,1.03e-3,25,EIS,10.1016/j.matdes.2023.111690,Measured
 LiInF4,mp-8892,Orthorhombic,24,Pbcn,0.0,stable,1,0.0,,,,,Not_Reported
 LiYF4,mp-3700,Tetragonal,12,I4_1/a,0.0,stable,3,17.37761750000022,,,,,Not_Reported
